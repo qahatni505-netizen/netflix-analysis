@@ -25,4 +25,4 @@ This project analyzes the Netflix catalog dataset to explore content production 
 ## How to Run
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/qahatni505-netizen/netfllix-analysis.git](https://github.com/qahatni505-netizen/netfllix-analysis.git)
+   git clone [https://github.com/qahatni505-netizen/netflix-analysis.git](https://github.com/qahatni505-netizen/netflix-analysis.git)
